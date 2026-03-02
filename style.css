@@ -60,3 +60,18 @@ button {
     padding: 10px 25px;
     border-radius: 8px;
 }
+.bannerparent{
+    background-image: url(download.jpg);
+    background-repeat: no-repeat;
+    
+    background-position: center;
+    background-size: cover;
+
+}
+.overlay{
+    background-color: #0f0d0d3d;
+    padding-top: 250px;
+    padding-bottom: 250px;
+color: white;
+text-align: center;
+}
